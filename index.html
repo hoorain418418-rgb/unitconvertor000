@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Converter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔄 Unit Converter</h1>
+
+    <div class="converter-box">
+        
+        <input type="number" id="inputValue" placeholder="Enter value">
+
+        <select id="conversionType">
+            <option value="mToKm">Meter → Kilometer</option>
+            <option value="kmToM">Kilometer → Meter</option>
+            <option value="gToKg">Gram → Kilogram</option>
+            <option value="kgToG">Kilogram → Gram</option>
+            <option value="cToF">Celsius → Fahrenheit</option>
+            <option value="fToC">Fahrenheit → Celsius</option>
+        </select>
+
+        <button onclick="convertUnit()">Convert</button>
+
+        <h2 id="result">Result: </h2>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
